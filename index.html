@@ -58,6 +58,9 @@
   }
   button.chip:hover{color:var(--text);border-color:var(--flare)}
   .hint{font-size:13px;color:var(--muted)}
+  .intro .lede{margin:0;font-size:16.5px;line-height:1.5;color:var(--text)}
+  .intro .steps{margin:14px 0 0;padding:0 0 0 20px;color:var(--muted);font-size:14.5px;display:grid;gap:6px}
+  .intro .steps b{color:var(--flare2)}
   #result{display:none}
   .verdictBox{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
   .gauge{
@@ -107,6 +110,16 @@
   </header>
 
   <div class="privacy">🔒 100% offline: your text is analyzed inside this page, no server, no API, no copy stored.</div>
+
+  <div class="card intro">
+    <p class="lede">Scam messages are built to be read in five seconds. PhishLens reads them slower:
+    the domain, the structure of the link, the words chosen to make you hurry.</p>
+    <ol class="steps">
+      <li><b>Paste</b> the message, the SMS, the link.</li>
+      <li><b>Read</b> the score and every reason that produced it.</li>
+      <li><b>Trust nothing else</b>: nothing is uploaded, no account, no model, no API.</li>
+    </ol>
+  </div>
 
   <div class="card">
     <label for="input">Suspicious message or link</label>
